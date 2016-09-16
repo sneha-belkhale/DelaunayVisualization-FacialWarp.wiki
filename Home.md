@@ -1,4 +1,4 @@
-Welcome to the DelaunayVisualization-FacialWarp wiki!
+![](http://www.freedigitalphotos.net/images/img/homepage/golf-1-top-82328.jpg)Welcome to the DelaunayVisualization-FacialWarp wiki!
 
 This is a python script that takes in a portrait image, uses built in
 OpenCV Haar Cascades to find the 68 facial landmarks, and displays a
